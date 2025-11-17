@@ -16,7 +16,7 @@ async function test() {
     await driver.findElement(By.xpath("//input[@id='twotabsearchtextbox']")).sendKeys("laptop core i7" + Key.ENTER);
     await driver.findElement(By.xpath("//div[@data-cy='title-recipe']")).click();
     await driver.sleep(2000);
-    //await driver.quit();
+    await driver.quit();
 }
 
 test();
